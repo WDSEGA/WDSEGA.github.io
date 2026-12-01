@@ -169,10 +169,18 @@ body[data-theme="night"] .setpanel button,body[data-theme="ink"] .setpanel butto
 <script>
 (function(){
   "use strict";
-  var BOOK='xiyouji', KEY='wrsj_xiyouji_';
+  var qm=location.search.match(/[?&]book=([a-z0-9_-]+)/i);
+  var BOOK=(qm?qm[1]:'xiyouji');
+  var KEY='wrsj_'+BOOK+'_';
   var BM_KEY=KEY+'bm', READ_KEY=KEY+'read';
   var book=null, cur=1, LANG='zh', reader=document.getElementById('reader');
-  var INFO_EN={title:'Journey to the West',author:'Wu Cheng\'en',dynasty:'Ming'};
+  var INFO_EN={
+    'xiyouji':{title:'Journey to the West',author:'Wu Cheng\'en',dynasty:'Ming'},
+    'shuihu':{title:'Water Margin',author:'Shi Nai\'an',dynasty:'Ming'},
+    'sanguo':{title:'Romance of the Three Kingdoms',author:'Luo Guanzhong',dynasty:'Ming'},
+    'hongloumeng':{title:'Dream of the Red Chamber',author:'Cao Xueqin',dynasty:'Qing'}
+  };
+  function infoEn(){return INFO_EN[BOOK]||{title:'Chinese Classic',author:'',dynasty:''}}
   function $(id){return document.getElementById(id)}
   function t(zh,en){return LANG==='en'?en:zh}
   function getArr(k){try{var a=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}}
@@ -203,7 +211,7 @@ body[data-theme="night"] .setpanel button,body[data-theme="ink"] .setpanel butto
     if(!book)return;
     $('chIndicator').textContent=LANG==='en'?('Ch. '+cur+' / '+book.totalChapters):('第 '+cur+' / '+book.totalChapters+' 回');
     $('chMeta').textContent=LANG==='en'
-      ?(INFO_EN.title+' · '+INFO_EN.author+' · '+INFO_EN.dynasty+' Dynasty · Ch. '+cur+' / '+book.totalChapters)
+      ?(infoEn().title+' · '+infoEn().author+' · '+infoEn().dynasty+' Dynasty · Ch. '+cur+' / '+book.totalChapters)
       :(book.title+' · '+book.author+' · '+book.dynasty+'代 · 第 '+cur+' / '+book.totalChapters+' 回');
   }
   function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
