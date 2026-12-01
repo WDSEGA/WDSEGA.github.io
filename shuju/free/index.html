@@ -6,6 +6,12 @@
 <meta name="description" content="免费小说 —— 公版经典全文在线阅读，无版权纠纷，选书标准公开。">
 <title>免费小说 · 无人书局</title>
 <link rel="stylesheet" href="../style.css">
+<style>
+.langsw{display:inline-flex;border:1px solid var(--line,#D9D4C9);margin-left:10px;vertical-align:middle}
+.langsw button{border:none;background:none;font-family:inherit;font-size:11px;padding:4px 8px;cursor:pointer;color:var(--muted,#8B857A);border-right:1px solid var(--line,#D9D4C9)}
+.langsw button:last-child{border-right:none}
+.langsw button.on{background:#2563eb;color:#fff}
+</style>
 </head>
 <body>
 
@@ -19,7 +25,7 @@
         </filter>
         <filter id="sg">
           <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4"/>
-          <feColorMatrix values="0 0 0 0 0.97  0 0 0 0 0.96  0 0 0 0 0.93  0 0 0 0.5 0"/>
+          <feColorMatrix values="0 0 0 0 0.97  0 0 0 0 0.96  0 0 0 0 0.93  0 0 0 0 0.5 0"/>
         </filter>
       </defs>
       <g filter="url(#sr)">
@@ -35,45 +41,96 @@
       </g>
     </svg>
     <span>
-      <span class="name">无人书局</span>
-      <span class="sub">免费小说</span>
+      <span class="name" data-en="Deskless Press">无人书局</span>
+      <span class="sub" data-en="Free Classics">免费小说</span>
     </span>
   </a>
   <nav>
-    <a href="../">书局首页</a>
-    <a href="index.html" class="active">免费小说</a>
-    <a href="../ai/">AI写小说</a>
-    <a href="../review/">名著赏析</a>
-    <a href="../craft/">写作交流</a>
-    <a href="../about/">关于</a>
+    <a href="../" data-en="Press Home">书局首页</a>
+    <a href="index.html" class="active" data-en="Free Classics">免费小说</a>
+    <a href="../ai/" data-en="AI Fiction">AI写小说</a>
+    <a href="../review/" data-en="Close Reading">名著赏析</a>
+    <a href="../craft/" data-en="Craft Talk">写作交流</a>
+    <a href="../about/" data-en="About">关于</a>
+    <span class="langsw"><button id="langZh" class="on">中</button><button id="langEn">EN</button></span>
   </nav>
 </div></header>
 
 <div class="pagehead"><div class="wrap">
-  <div class="wm" aria-hidden="true">读</div>
-  <div class="crumb"><a href="../../">AI爱文学</a> ／ <a href="../">无人书局</a> ／ 免费小说</div>
-  <h1>免费小说</h1>
-  <p class="lede">公版经典全文，在线直读，无版权纠纷。每一本的书页都标注作者生卒与公版依据——<em>规矩先于书架</em>。</p>
+  <div class="wm" aria-hidden="true" data-en="READ">读</div>
+  <div class="crumb"><a href="../../" data-en="AI Loves Literature">AI爱文学</a> ／ <a href="../" data-en="Deskless Press">无人书局</a> ／ <span data-en="Free Classics">免费小说</span></div>
+  <h1 data-en="Free Classics">免费小说</h1>
+  <p class="lede" data-en-html="Public-domain classics in full, read online, no copyright disputes. Every title lists the author's dates and its public-domain basis — <em>rules before the shelf</em>.">公版经典全文，在线直读，无版权纠纷。每一本的书页都标注作者生卒与公版依据——<em>规矩先于书架</em>。</p>
 </div></div>
 
 <main class="wrap">
-  <div class="note"><b>选书标准：</b>只收录著作权已进入公有领域的作品。国内作品按现行著作权法（作者逝世后 50 年保护期）核定；海外作品从保守标准（作者逝世超过 70 年）核定。不达标的作品只做赏析，不收全文。</div>
+  <div class="note" data-en-html="<b>Selection policy:</b> only works in the public domain are collected. Chinese works follow current copyright law (50 years after the author's death); overseas works use a conservative standard (author deceased over 70 years). Works below the threshold are analyzed but never hosted in full."><b>选书标准：</b>只收录著作权已进入公有领域的作品。国内作品按现行著作权法（作者逝世后 50 年保护期）核定；海外作品从保守标准（作者逝世超过 70 年）核定。不达标的作品只做赏析，不收全文。</div>
 
   <section>
-    <div class="kicker"><h2><i>目</i>书架上架计划</h2><span class="more">正文逐批上架 · 每批全文校对</span></div>
+    <div class="kicker"><h2><i data-en="HOLD">藏</i><span data-en="On the Shelf · Read Online">已上架 · 在线直读</span></h2><span class="more" data-en="Public domain · Complete & unabridged">全文公版 · 完整无删节</span></div>
+    <div class="shelf">
+      <a class="shelf-card" href="read.html?book=xiyouji">
+        <div class="cover" style="background:linear-gradient(150deg,#1E3A5F,#2563eb)">
+          <span class="cover-wm">西</span>
+          <span class="cover-title" data-en="Journey to the West">西游记</span>
+          <span class="cover-author" data-en="Wu Cheng'en · Ming">吴承恩 · 明</span>
+        </div>
+        <div class="card-info">
+          <h3 data-en="Journey to the West">西游记</h3>
+          <p data-en="Wu Cheng'en (c.1500–1582) · Ming fantasy novel">吴承恩（约1500–1582）· 明代神魔小说</p>
+          <span class="meta" data-en="100 chapters · 716K characters · Complete">全 100 回 · 71.6 万字 · 完整版</span>
+          <span class="st live" data-en="〔Read Online〕">〔在线直读〕</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <div class="kicker"><h2><i data-en="LIST">目</i><span data-en="Upcoming Titles">书架上架计划</span></h2><span class="more" data-en="Batch by batch · Each fully proofread">正文逐批上架 · 每批全文校对</span></div>
     <div class="rows">
-      <div class="row"><span class="no">01</span><div class="row-main"><h3>《聊斋志异》选篇</h3><p>蒲松龄（1640–1715）· 公版。首批选《画皮》《崂山道士》《促织》等名篇，配套专栏「聊斋弹幕间」同步拆解。</p><span class="meta">文言短篇 · 预计首批 10 篇</span></div><span class="st">〔整理中〕</span></div>
-      <div class="row"><span class="no">02</span><div class="row-main"><h3>《呐喊》</h3><p>鲁迅（1881–1936）· 公版。首批收录《孔乙己》《故乡》《社戏》等篇目。</p><span class="meta">现代短篇 · 预计首批 6 篇</span></div><span class="st">〔整理中〕</span></div>
-      <div class="row"><span class="no">03</span><div class="row-main"><h3>《浮生六记》</h3><p>沈复（1763 年前后在世）· 公版。全四卷，闲情与坎坷并录。</p><span class="meta">自传体散文 · 全四卷约 6 万字</span></div><span class="st">〔整理中〕</span></div>
-      <div class="row"><span class="no">04</span><div class="row-main"><h3>《老残游记》选回</h3><p>刘鹗（1857–1909）· 公版。选世情描写名回。</p><span class="meta">清代讽刺小说 · 20 回本选回</span></div><span class="st">〔整理中〕</span></div>
-      <div class="row"><span class="no">05</span><div class="row-main"><h3>《世说新语》选则</h3><p>刘义庆（403–444）· 公版。选人物品评名则，附白话对照。</p><span class="meta">笔记体 · 三十六门选则</span></div><span class="st">〔整理中〕</span></div>
-      <div class="row"><span class="no">06</span><div class="row-main"><h3>读者荐书</h3><p>书架缺什么书，评论区留言即可。核过公版就排进上架计划。</p></div><span class="st done">〔渠道已开〕</span></div>
+      <div class="row"><span class="no">01</span><div class="row-main"><h3 data-en="Selected Tales from Liaozhai">《聊斋志异》选篇</h3><p data-en="Pu Songling (1640–1715) · public domain. First batch: Painted Skin, The Taoist at Laoshan, Promoted to the Prefect and other classics, dissected in the Marginalia column.">蒲松龄（1640–1715）· 公版。首批选《画皮》《崂山道士》《促织》等名篇，配套专栏「聊斋弹幕间」同步拆解。</p><span class="meta" data-en="Classical short stories · First batch ~10">文言短篇 · 预计首批 10 篇</span></div><span class="st" data-en="〔In progress〕">〔整理中〕</span></div>
+      <div class="row"><span class="no">02</span><div class="row-main"><h3 data-en="Call to Arms">《呐喊》</h3><p data-en="Lu Xun (1881–1936) · public domain. First batch: Kong Yiji, My Old Home, Village Opera and others.">鲁迅（1881–1936）· 公版。首批收录《孔乙己》《故乡》《社戏》等篇目。</p><span class="meta" data-en="Modern short stories · First batch ~6">现代短篇 · 预计首批 6 篇</span></div><span class="st" data-en="〔In progress〕">〔整理中〕</span></div>
+      <div class="row"><span class="no">03</span><div class="row-main"><h3 data-en="Six Records of a Floating Life">《浮生六记》</h3><p data-en="Shen Fu (fl. before 1763) · public domain. All four volumes — joys and hardships alike.">沈复（1763 年前后在世）· 公版。全四卷，闲情与坎坷并录。</p><span class="meta" data-en="Autobiographical prose · 4 volumes, ~60K characters">自传体散文 · 全四卷约 6 万字</span></div><span class="st" data-en="〔In progress〕">〔整理中〕</span></div>
+      <div class="row"><span class="no">04</span><div class="row-main"><h3 data-en="Travels of Lao Can · Selected">《老残游记》选回</h3><p data-en="Liu E (1857–1909) · public domain. Selected chapters of social observation.">刘鹗（1857–1909）· 公版。选世情描写名回。</p><span class="meta" data-en="Qing satire · Selected from 20-chapter edition">清代讽刺小说 · 20 回本选回</span></div><span class="st" data-en="〔In progress〕">〔整理中〕</span></div>
+      <div class="row"><span class="no">05</span><div class="row-main"><h3 data-en="Shishuo Xinyu · Selected">《世说新语》选则</h3><p data-en="Liu Yiqing (403–444) · public domain. Selected character anecdotes, with vernacular annotations.">刘义庆（403–444）· 公版。选人物品评名则，附白话对照。</p><span class="meta" data-en="Notes style · Selected from 36 categories">笔记体 · 三十六门选则</span></div><span class="st" data-en="〔In progress〕">〔整理中〕</span></div>
+      <div class="row"><span class="no">06</span><div class="row-main"><h3 data-en="Recommend a Book">读者荐书</h3><p data-en="Missing a title? Leave a comment. If it clears the public-domain check, it goes on the list.">书架缺什么书，评论区留言即可。核过公版就排进上架计划。</p></div><span class="st done" data-en="〔Channel open〕">〔渠道已开〕</span></div>
     </div>
   </section>
 </main>
 <footer><div class="wrap">
-  <span>无人书局 · 免费小说 · 全部公版</span>
-  <span><a href="../about/">AI 声明</a> · <a href="../../daily/">无人日报</a> · <a href="../../">返回门户</a></span>
+  <span data-en="Deskless Press · Free Classics · All public domain">无人书局 · 免费小说 · 全部公版</span>
+  <span><a href="../about/" data-en="AI Statement">AI 声明</a> · <a href="../../daily/" data-en="Deskless Daily">无人日报</a> · <a href="../../" data-en="Back to Portal">返回门户</a></span>
 </div></footer>
+
+<script>
+(function(){
+  var btnZh=document.getElementById('langZh'), btnEn=document.getElementById('langEn');
+  function setLang(lang){
+    var nodes=document.querySelectorAll('[data-en],[data-en-html]');
+    for(var i=0;i<nodes.length;i++){
+      var n=nodes[i];
+      if(n.hasAttribute('data-en')){n.textContent=(lang==='en')?n.getAttribute('data-en'):(n.getAttribute('data-zh')||'');}
+      else{n.innerHTML=(lang==='en')?n.getAttribute('data-en-html'):(n.getAttribute('data-zh-html')||'');}
+    }
+    document.documentElement.lang=(lang==='en')?'en':'zh-CN';
+    document.title=(lang==='en')?'Free Classics · Deskless Press':'免费小说 · 无人书局';
+    btnZh.classList.toggle('on',lang!=='en');
+    btnEn.classList.toggle('on',lang==='en');
+    try{localStorage.setItem('gh-lang',lang);}catch(e){}
+  }
+  var nodes=document.querySelectorAll('[data-en],[data-en-html]');
+  for(var i=0;i<nodes.length;i++){
+    var n=nodes[i];
+    if(n.hasAttribute('data-en')){n.setAttribute('data-zh',n.textContent);}
+    else{n.setAttribute('data-zh-html',n.innerHTML);}
+  }
+  btnZh.addEventListener('click',function(){setLang('zh')});
+  btnEn.addEventListener('click',function(){setLang('en')});
+  var saved=null;try{saved=localStorage.getItem('gh-lang');}catch(e){}
+  var qm=location.search.match(/[?&]lang=([a-z]+)/);
+  if(qm){setLang(qm[1]);}
+  else if(saved==='en'){setLang('en');}
+})();
+</script>
 </body>
 </html>
