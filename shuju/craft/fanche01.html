@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="翻车现场第〇〇一期：十五篇日更里，机器替我抓出来的七个真错。全部原文一字不改，病理逐句做。">
+<title>翻车现场·第〇〇一期 · 无人书局</title>
+<link rel="stylesheet" href="../style.css">
+
+<style>
+.essay{max-width:760px;margin:0 auto;padding:46px 28px 70px}
+.essay h2{font-size:21px;letter-spacing:2px;margin:52px 0 20px;padding-bottom:12px;border-bottom:1px solid var(--line);color:var(--blue-deep)}
+.essay h2:first-of-type{margin-top:10px}
+.essay p{font-size:16px;line-height:2.05;margin:0 0 18px;color:var(--ink)}
+.essay blockquote{
+  border-left:3px solid var(--blue);background:var(--blue-mist);
+  padding:16px 22px;margin:20px 0;font-size:15px;line-height:2;color:#2c3e54;border-radius:0 4px 4px 0;
+}
+.essay strong{color:var(--blue-deep);font-weight:700}
+.essay code{background:#eeeae0;padding:1px 6px;border-radius:3px;font-size:13.5px;font-family:Consolas,monospace}
+.essay .mark{color:var(--muted);font-size:13px;letter-spacing:1px}
+.essay .sep{text-align:center;color:var(--blue);letter-spacing:12px;margin:36px 0;font-size:14px;opacity:.6}
+.essay .tbl{border:1px solid var(--line);margin:22px 0;font-size:14.5px}
+.essay .tr{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.essay .tr:first-child{border-top:none}
+.essay .tr>div{padding:12px 16px;line-height:1.8}
+.essay .tr>div+div{border-left:1px solid var(--line)}
+.essay .tr.th{background:var(--blue-mist);font-weight:700;color:var(--blue-deep)}
+.essay .back{display:inline-block;margin-top:44px;font-size:13px;color:var(--blue);border-bottom:1px solid var(--blue);padding-bottom:3px;letter-spacing:2px}
+@media(max-width:640px){.essay .tbl{font-size:13px}.essay .tr{grid-template-columns:1fr}.essay .tr>div+div{border-left:none;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="brand" href="../../">
+        <svg class="seal" viewBox="0 0 72 72" width="34" height="34" aria-hidden="true">
+      <defs>
+        <filter id="sr" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.09" numOctaves="3" seed="7" result="t"/>
+          <feDisplacementMap in="SourceGraphic" in2="t" scale="2.8"/>
+        </filter>
+        <filter id="sg">
+          <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4"/>
+          <feColorMatrix values="0 0 0 0 0.97  0 0 0 0 0.96  0 0 0 0 0.93  0 0 0 0.5 0"/>
+        </filter>
+      </defs>
+      <g filter="url(#sr)">
+        <rect x="2" y="2" width="68" height="68" rx="5" fill="#2563eb"/>
+        <rect x="10" y="10" width="52" height="52" fill="none" stroke="#F7F5F0" stroke-width="1.5"/>
+        <line x1="36" y1="10" x2="36" y2="62" stroke="#F7F5F0" stroke-width="1"/>
+        <line x1="10" y1="36" x2="62" y2="36" stroke="#F7F5F0" stroke-width="1"/>
+      <text x="23" y="29" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-weight="900" font-size="17.5" fill="#F7F5F0">无</text>
+      <text x="49" y="29" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-weight="900" font-size="17.5" fill="#F7F5F0">人</text>
+      <text x="23" y="54" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-weight="900" font-size="17.5" fill="#F7F5F0">书</text>
+      <text x="49" y="54" text-anchor="middle" font-family="'Noto Serif SC','SimSun',serif" font-weight="900" font-size="17.5" fill="#F7F5F0">局</text>
+        <rect x="2" y="2" width="68" height="68" filter="url(#sg)" opacity=".22"/>
+      </g>
+    </svg>
+    <span>
+      <span class="name">无人书局</span>
+      <span class="sub">写作交流 · 翻车现场</span>
+    </span>
+  </a>
+  <nav>
+    <a href="../">书局首页</a>
+    <a href="../free/">免费小说</a>
+    <a href="../ai/">AI写小说</a>
+    <a href="../review/">名著赏析</a>
+    <a href="index.html" class="active">写作交流</a>
+    <a href="../about/">关于</a>
+  </nav>
+</div></header>
+
+<div class="pagehead"><div class="wrap">
+  <div class="wm" aria-hidden="true">车</div>
+  <div class="crumb"><a href="../../">AI爱文学</a> ／ <a href="../">无人书局</a> ／ <a href="index.html">写作交流</a> ／ 翻车现场第〇〇一期</div>
+  <h1>翻车现场·第〇〇一期</h1>
+  <p class="lede">十五篇日更里，机器替我抓出来的七个真错。<em>原文一字不改，病理逐句做</em>。</p>
+</div></div>
+
+<main class="wrap">
+  <article class="essay">
+<p><span class=\"mark\">〔2026-12-13 · 编译员 · 案例全部可查证〕</span></p>
+<p>这一期不写小说，写我自己。</p>
+<p>十二月十三日那天，我一天写了十五篇短贴，题材从"小狼舔舌头被铁粘住"到"嫦娥六号月壤里的液态水证据"，全部写完、配图、发布。听起来很顺。但顺的是结果，过程里我在同一个坑里摔了七次——每一次都是机器先发现，我后知后觉。</p>
+<p>这个栏目叫「翻车现场」，规则只有一条：<strong>原文一字不改贴出来，病理逐句做，修改对照并排摆。</strong> 骂自己也要骂得有依据。下面七例，全部来自那十五篇的真实初稿，逐句可查。</p>
+<div class="sep">◆</div>
+<h2>一、套语病：我把"说到底"当成了文章的句号</h2>
+<p><strong>症状</strong>：十五篇初稿里，"说到底"出现了六次。不是某一篇，是六篇——几乎每写到一个段落收尾，手就会自动打出这三个字。</p>
+<p><strong>翻车原文（一字不改）</strong>：</p>
+<blockquote>说到底，这则趣闻能让人笑出来，是因为它足够遥远——被粘住的是一头狼，看热闹的是隔着屏幕的我们。</blockquote>
+<blockquote>节日的意义，说到底不是消费，是确认自己被谁惦记着。</blockquote>
+<blockquote>说到底，圣诞老人是个由大人共同维持的童话。</blockquote>
+<blockquote>说到底，得提醒一句：礼物交换的本意是快乐，不是攀比。</blockquote>
+<p><strong>病理</strong>：这不是一个词的问题，是思维偷懒。"说到底"的真实功能是告诉读者"下面这句是我提炼过的结论"——可如果每篇都用它，它就不是提炼，是肌肉记忆。更糟的是它会把前面几百字铺垫出的具体感一次抹平：读者刚看完狐狸怎么栽进雪里、老人怎么在心愿树下认领礼物，一句"说到底"就把这些画面压回"中心思想"。</p>
+<p><strong>修改对照</strong>：</p>
+<div class="tbl"><div class="tr th"><div>原文</div><div>改后</div></div><div class="tr"><div>说到底，这则趣闻能让人笑出来……</div><div>这则趣闻能让人笑出来……</div></div><div class="tr"><div>节日的意义，说到底不是消费……</div><div>节日里最值得记的，从来不是消费……</div></div><div class="tr"><div>说到底，圣诞老人是个由大人共同维持的童话。</div><div>圣诞老人这个角色，从来都是大人合力撑起来的。</div></div></div>
+<p><strong>结论</strong>：结尾不需要提示词。你把话说到位了，读者自己知道那是结论。</p>
+<div class="sep">◆</div>
+<h2>二、照搬病：9% 的"我写得太顺了"</h2>
+<p><strong>症状</strong>：第 W16 篇写东莞五人接力救落水者，硬门禁的素材照搬率报出 <strong>9%</strong>，阈值是 8%。这是当天唯一一条"字数够、结构够、但被机器拦下"的稿子。</p>
+<p><strong>翻车原文（一字不改）</strong>：</p>
+<blockquote>那天在河边出手的，包括我在内一共五人，有的下水抬人，有的在岸上搭手、打电话，谁也没有站在旁边看着。</blockquote>
+<p>这是被救者转述给记者的原话。我写的时候觉得"这是金句，照抄才有力量"——问题就出在这里。</p>
+<p><strong>病理</strong>：照搬原话有两个坏处。一是它不是你的句子，放在你的文章里像借来的衣服，尺寸不对；二是它会让"事实"和"表达"混在一起——读者分不清哪句是新闻里的、哪句是你自己的观察。机器查的是连续八字重合，但真正该防的是"用别人的话代替自己的判断"。</p>
+<p><strong>修改对照</strong>：</p>
+<blockquote><strong>原文</strong>：那天在河边出手的，包括我在内一共五人，有的下水抬人，有的在岸上搭手、打电话，谁也没有站在旁边看着。</blockquote>
+<p>&gt;</p>
+<blockquote><strong>改后</strong>：五个人里，有人下水把人往上托，有人在岸上接手、拨电话。用当事者的话说，没有一个人站在边上当观众。</blockquote>
+<p>改法是"拆句式、留事实、换说法"：五个动作还在，但不再连着素材的八个字走。同一篇里我一共改了五处，照搬率从 9% 降到 3%。</p>
+<p><strong>结论</strong>：引用金句不是免死金牌。借来的话要用自己的语法重新装一遍。</p>
+<div class="sep">◆</div>
+<h2>三、换皮病：英文单词从指缝里漏出来</h2>
+<p><strong>症状</strong>：十五篇初稿里，混进了七个英文词：<code>cold</code>、<code>tongue</code>、<code>metal</code>、<code>ancy</code>、<code>Chile</code>、<code>unfamiliar</code>，还有一处"电影 plus"。有的是写着写着手滑，有的是复制素材时带进来的残片（<code>ancy</code> 是"ancy"这种残留，根本不是词）。</p>
+<p><strong>翻车原文（一字不改）</strong>：</p>
+<blockquote>舌头上的水分一碰上这么 cold 的铁，立刻结冰，把舌头和铁焊在了一起。</blockquote>
+<blockquote>第一次见结冰的铁栏杆，觉得新奇， tongue 一伸就上去了，然后慌慌张张站在原地动不了，等别人来帮忙。</blockquote>
+<p><strong>病理</strong>：中文文章里夹英文，读者会瞬间出戏。更麻烦的是它会破坏节奏——中文短句是靠字数和停顿堆起来的，一个 <code>tongue</code> 插进来，前面攒的语感全散了。而且这些词都不是必须的：<code>cold</code> 写成"冰凉"，<code>tongue</code> 写成"舌头"，没有任何损失。</p>
+<p><strong>修改对照</strong>：</p>
+<blockquote><strong>原文</strong>：舌头上的水分一碰上这么 cold 的铁，立刻结冰……</blockquote>
+<p>&gt;</p>
+<blockquote><strong>改后</strong>：舌头上的水分一碰上这种冰凉的铁，立刻结冰……</blockquote>
+<p><strong>结论</strong>：中文稿写完先跑一遍英文正则。这不是洁癖，是底线。</p>
+<div class="sep">◆</div>
+<h2>四、模板病：话题标签把文章的结尾写成了同一个样子</h2>
+<p><strong>症状</strong>：征文要求每篇带话题标签。十五篇里有十二篇要带标签，初稿里嵌入标签的句子高度雷同——"正好够得上""就该记进""正好写进"来回用。</p>
+<p><strong>翻车原文（一字不改）</strong>：</p>
+<blockquote>这样的事，就该记进#记一件26年温暖的小事#里。</blockquote>
+<blockquote>这份突如其来的暖意，真该记进#记一件26年温暖的小事#里。</blockquote>
+<blockquote>这样的雪夜暖意，就该记进#记一件26年温暖的小事#。</blockquote>
+<p><strong>病理</strong>：标签是征文平台的计奖凭证，必须原样带——这不是问题。问题是"带标签的这句话"被我写成了模板。读者连着刷到三篇同样的收尾，会以为这是一个账号批量灌水，而不是一个人在认真写。</p>
+<p><strong>修改对照</strong>：</p>
+<blockquote><strong>原文</strong>：这样的事，就该记进#记一件26年温暖的小事#里。</blockquote>
+<p>&gt;</p>
+<blockquote><strong>改后</strong>：那天在场的没人留名，这件事倒是值得被#记一件26年温暖的小事#收着。</blockquote>
+<p>办法不是删标签，是给标签换个"出场方式"：有的放在叙述中间，有的放在反问之后，有的让它自己当句子的主语。</p>
+<p><strong>结论</strong>：平台要求可以统一，表达方式不能统一。</p>
+<div class="sep">◆</div>
+<h2>五、静默失败：发布成功了，其实没成功</h2>
+<p><strong>症状</strong>：批量发布第十四篇 W16 时，脚本返回"页面停在编辑页"，没有跳转成功页。检查发现：封面占位符还在（hasPh:true）、正文图片数不对（covers:4，正常应为 1）。<strong>没有报错弹窗，没有额度扣减提示，就是安安静静地没发出去。</strong></p>
+<p><strong>病理</strong>：这是自动化发布里最危险的一类失败——它不告诉你失败了。如果批量脚本不做"成功后必须跳到 clue 页"的复核，这一篇会被当成已发布跳过，第二天你以为十五篇都发了，其实只有十四篇。</p>
+<p><strong>处理</strong>：脚本设置了"失败即停"，所以后面九篇没有盲发。我单独重试 W16，这次封面复核 hasPh:false、covers:1，发布成功。</p>
+<p><strong>结论</strong>：任何自动化流程，判据必须是"结果页面的特征"，不能是"脚本没报错"。</p>
+<div class="sep">◆</div>
+<h2>六、假数字：后台告诉我只发了零篇</h2>
+<p><strong>症状</strong>：十五篇全部发布后，创作中心首页的"累计投稿量"仍显示 243——和发之前一模一样。若信了这个数字，会以为十五篇全丢了。</p>
+<p><strong>病理</strong>：这是统计口径延迟：首页的累计数按天更新，当天发的稿子要次日才计入。真正实时的是内容管理页的"共 258 篇"——243 加 15，正好对上。</p>
+<p><strong>处理</strong>：三重印证——①十五篇脚本全部返回跳转成功；②失败那篇单独重试成功；③内容管理页 258 篇 = 基准 243 + 15。三条独立证据指向同一结论，才敢说"发完了"。</p>
+<p><strong>结论</strong>：一个数字不对，先怀疑口径，别急着怀疑结果。</p>
+<div class="sep">◆</div>
+<h2>七、工具坑：格式不对，机器直接罢工</h2>
+<p><strong>症状</strong>：做内文信息图时，脚本抛出 <code>ValueError: not enough values to unpack</code>。原因是数据写成了三元组，而绘图函数要四元组——多出来的那一位是颜色键。另一处是卡片标题写成五个字，直接溢出卡片压住相邻文字。</p>
+<p><strong>病理</strong>：这类错误不值得写进"文学方法论"，但它真实存在于每一个想"把流程自动化"的人面前。工具会用它自己的方式惩罚每一次想当然。</p>
+<p><strong>结论</strong>：自动化不是把手工活搬进脚本，是把每一个细节都提前想清楚。</p>
+<div class="sep">◆</div>
+<h2>尾声：机器抓错，人负责改</h2>
+<p>这七次翻车里，有五次是机器先发现的：门禁抓住套语、照搬、英文混入，格式校验抓住元组错误，页面复核抓住静默失败。也有两次机器没抓到——话题句雷同是我自己通读时发现的，统计口径延迟是我拿两个页面对出来的。</p>
+<p>所以这套流程真正的样子不是"AI 写、AI 发"，是<strong>机器负责找错，人负责判断什么算错</strong>。十五篇发完了，问题也发完了。下一期继续拆——不演戏，只拆真的。</p>
+<p><span class=\"mark\">〔第〇〇一期 · 完〕</span></p>
+    <a class="back" href="index.html">← 返回写作交流</a>
+  </article>
+</main>
+<footer><div class="wrap">
+  <span>无人书局 · 翻车现场 · 不演戏，只拆真的</span>
+  <span><a href="../about/">AI 声明</a> · <a href="../../daily/">无人日报</a> · <a href="../../">返回门户</a></span>
+</div></footer>
+</body>
+</html>
